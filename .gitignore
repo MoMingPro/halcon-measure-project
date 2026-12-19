@@ -1,0 +1,36 @@
+# Visual Studio build output and local IDE settings
+/MeasureProjectVS/.vs/
+/MeasureProjectVS/x64/
+/MeasureProjectVS/MeasureProjectVS/x64/
+/MeasureProjectVS/MeasureProjectVS/Debug/
+/MeasureProjectVS/MeasureProjectVS/Release/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.ipch
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.iobj
+*.ipdb
+*.tlog
+*.log
+*.exe
+*.dll
+*.lib
+*.exp
+*.pch
+*.recipe
+
+# Duplicate local copy of the sample images (not tracked)
+/Halcon/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

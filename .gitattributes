@@ -1,0 +1,7 @@
+# Keep binary image assets untouched
+*.bmp binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
